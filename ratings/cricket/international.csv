@@ -16,26 +16,26 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,international,test,female,4,south-africa-women,South Africa,,,1435,4,,2024-12-15
 2026-12-08,international,odi,male,1,india,India,,,1763,506,,2026-10-03
 2026-12-08,international,odi,male,2,new-zealand,New Zealand,,,1733,377,,2026-07-21
-2026-12-08,international,odi,male,3,south-africa,South Africa,,,1699,382,,2026-12-04
+2026-12-08,international,odi,male,3,south-africa,South Africa,,,1705,383,,2026-12-07
 2026-12-08,international,odi,male,4,pakistan,Pakistan,,,1692,414,,2026-10-31
 2026-12-08,international,odi,male,5,australia,Australia,,,1685,462,,2026-11-18
 2026-12-08,international,odi,male,6,england,England,,,1650,435,,2026-11-18
 2026-12-08,international,odi,male,7,sri-lanka,Sri Lanka,,,1612,473,,2026-10-31
-2026-12-08,international,odi,male,8,bangladesh,Bangladesh,,,1555,327,,2026-12-04
+2026-12-08,international,odi,male,8,bangladesh,Bangladesh,,,1548,328,,2026-12-07
 2026-12-08,international,odi,male,9,west-indies,West Indies,,,1533,380,,2026-10-03
-2026-12-08,international,odi,male,10,kuwait,Kuwait,,,1517,1,,2026-12-05
-2026-12-08,international,odi,male,11,italy,Italy,,,1461,2,,2026-12-06
-2026-12-08,international,odi,male,12,scotland,Scotland,,,1441,113,,2026-08-13
-2026-12-08,international,odi,male,13,namibia,Namibia,,,1431,86,,2026-12-06
+2026-12-08,international,odi,male,10,italy,Italy,,,1461,2,,2026-12-06
+2026-12-08,international,odi,male,11,scotland,Scotland,,,1441,113,,2026-08-13
+2026-12-08,international,odi,male,12,namibia,Namibia,,,1431,86,,2026-12-06
+2026-12-08,international,odi,male,13,kuwait,Kuwait,,,1427,2,,2026-12-07
 2026-12-08,international,odi,male,14,zimbabwe,Zimbabwe,,,1415,275,,2026-10-17
 2026-12-08,international,odi,male,15,united-states-of-america,United States of America,,,1414,82,,2026-10-13
 2026-12-08,international,odi,male,16,ireland,Ireland,,,1390,129,,2026-11-01
 2026-12-08,international,odi,male,17,netherlands,Netherlands,,,1387,96,,2026-11-02
 2026-12-08,international,odi,male,18,nepal,Nepal,,,1363,95,,2026-12-06
 2026-12-08,international,odi,male,19,uganda,Uganda,,,1354,2,,2026-12-06
-2026-12-08,international,odi,male,20,jersey,Jersey,,,1253,5,,2026-12-05
-2026-12-08,international,odi,male,21,united-arab-emirates,United Arab Emirates,,,1253,125,,2026-12-05
-2026-12-08,international,odi,male,22,canada,Canada,,,1183,71,,2026-12-05
+2026-12-08,international,odi,male,20,jersey,Jersey,,,1326,6,,2026-12-07
+2026-12-08,international,odi,male,21,united-arab-emirates,United Arab Emirates,,,1234,126,,2026-12-07
+2026-12-08,international,odi,male,22,canada,Canada,,,1207,72,,2026-12-07
 2026-12-08,international,odi,male,23,oman,Oman,,,1177,77,,2026-11-02
 2026-12-08,international,odi,female,1,australia-women,Australia,,,1973,127,,2026-10-14
 2026-12-08,international,odi,female,2,england-women,England,,,1711,139,,2026-09-06
@@ -69,7 +69,7 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,international,t20,male,13,united-arab-emirates,United Arab Emirates,,,1641,146,,2026-09-17
 2026-12-08,international,t20,male,14,kenya,Kenya,,,1635,127,,2026-09-19
 2026-12-08,international,t20,male,15,west-indies,West Indies,,,1626,236,,2026-10-14
-2026-12-08,international,t20,male,16,bahrain,Bahrain,,,1617,124,,2026-12-05
+2026-12-08,international,t20,male,16,bahrain,Bahrain,,,1619,125,,2026-12-07
 2026-12-08,international,t20,male,17,bermuda,Bermuda,,,1608,61,,2026-09-27
 2026-12-08,international,t20,male,18,austria,Austria,,,1606,82,,2026-07-30
 2026-12-08,international,t20,male,19,belgium,Belgium,,,1597,47,,2026-07-14
@@ -123,10 +123,10 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,international,t20,male,67,malawi,Malawi,,,1390,50,,2026-08-16
 2026-12-08,international,t20,male,68,turks-and-caicos-island,Turks and Caicos Island,,,1388,4,,2025-04-20
 2026-12-08,international,t20,male,69,brazil,Brazil,,,1371,22,,2026-08-09
-2026-12-08,international,t20,male,70,panama,Panama,,,1369,34,,2026-08-09
-2026-12-08,international,t20,male,71,vanuatu,Vanuatu,,,1368,43,,2026-05-17
-2026-12-08,international,t20,male,72,israel,Israel,,,1364,24,,2026-08-21
-2026-12-08,international,t20,male,73,thailand,Thailand,,,1360,73,,2026-12-04
+2026-12-08,international,t20,male,70,thailand,Thailand,,,1371,74,,2026-12-07
+2026-12-08,international,t20,male,71,panama,Panama,,,1369,34,,2026-08-09
+2026-12-08,international,t20,male,72,vanuatu,Vanuatu,,,1368,43,,2026-05-17
+2026-12-08,international,t20,male,73,israel,Israel,,,1364,24,,2026-08-21
 2026-12-08,international,t20,male,74,estonia,Estonia,,,1359,34,,2026-07-14
 2026-12-08,international,t20,male,75,mexico,Mexico,,,1353,31,,2026-08-08
 2026-12-08,international,t20,male,76,ghana,Ghana,,,1348,48,,2026-09-26
@@ -137,10 +137,10 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,international,t20,male,81,bahamas,Bahamas,,,1311,34,,2026-09-26
 2026-12-08,international,t20,male,82,suriname,Suriname,,,1308,14,,2026-03-15
 2026-12-08,international,t20,male,83,cameroon,Cameroon,,,1300,21,,2026-05-29
-2026-12-08,international,t20,male,84,bhutan,Bhutan,,,1299,53,,2026-12-05
-2026-12-08,international,t20,male,85,cambodia,Cambodia,,,1295,36,,2025-12-29
-2026-12-08,international,t20,male,86,croatia,Croatia,,,1295,33,,2026-05-23
-2026-12-08,international,t20,male,87,costa-rica,Costa Rica,,,1290,15,,2026-11-18
+2026-12-08,international,t20,male,84,cambodia,Cambodia,,,1295,36,,2025-12-29
+2026-12-08,international,t20,male,85,croatia,Croatia,,,1295,33,,2026-05-23
+2026-12-08,international,t20,male,86,costa-rica,Costa Rica,,,1290,15,,2026-11-18
+2026-12-08,international,t20,male,87,bhutan,Bhutan,,,1287,54,,2026-12-07
 2026-12-08,international,t20,male,88,seychelles,Seychelles,,,1287,16,,2026-03-28
 2026-12-08,international,t20,male,89,gibraltar,Gibraltar,,,1279,62,,2026-07-14
 2026-12-08,international,t20,male,90,st-helena,St Helena,,,1279,15,,2026-03-28
@@ -149,7 +149,7 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,international,t20,male,93,gambia,Gambia,,,1275,16,,2026-10-25
 2026-12-08,international,t20,male,94,sierra-leone,Sierra Leone,,,1275,60,,2026-09-27
 2026-12-08,international,t20,male,95,greece,Greece,,,1270,13,,2026-08-20
-2026-12-08,international,t20,male,96,maldives,Maldives,,,1241,51,,2026-12-04
+2026-12-08,international,t20,male,96,maldives,Maldives,,,1238,52,,2026-12-07
 2026-12-08,international,t20,male,97,turkey,Turkey,,,1224,24,,2026-07-29
 2026-12-08,international,t20,male,98,slovenia,Slovenia,,,1213,19,,2026-05-22
 2026-12-08,international,t20,male,99,serbia,Serbia,,,1205,38,,2026-07-14

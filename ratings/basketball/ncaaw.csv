@@ -3,7 +3,7 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,2,26,UCLA Bruins,UCLA,,2270.8,,,2026-12-06T23:00:00.000Z
 2026-12-08,ncaaw,,,3,251,Texas Longhorns,TEX,,2249.8,,,2026-12-06T22:00:00.000Z
 2026-12-08,ncaaw,,,4,99,LSU Tigers,LSU,,2207.1,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,5,130,Michigan Wolverines,MICH,,2203.3,,,2026-12-05T19:00:00.000Z
+2026-12-08,ncaaw,,,5,130,Michigan Wolverines,MICH,,2204.1,,,2026-12-08T00:00:00.000Z
 2026-12-08,ncaaw,,,6,41,UConn Huskies,CONN,,2195.3,,,2026-12-05T21:30:00.000Z
 2026-12-08,ncaaw,,,7,87,Notre Dame Fighting Irish,ND,,2153.4,,,2026-12-06T17:00:00.000Z
 2026-12-08,ncaaw,,,8,30,USC Trojans,USC,,2137.4,,,2026-12-05T23:00:00.000Z
@@ -12,11 +12,11 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,11,97,Louisville Cardinals,LOU,,2113,,,2026-12-06T21:00:00.000Z
 2026-12-08,ncaaw,,,12,201,Oklahoma Sooners,OU,,2105.9,,,2026-12-05T19:00:00.000Z
 2026-12-08,ncaaw,,,13,135,Minnesota Golden Gophers,MINN,,2104.3,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,14,356,Illinois Fighting Illini,ILL,,2093.7,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,14,356,Illinois Fighting Illini,ILL,,2094.1,,,2026-12-07T17:00:00.000Z
 2026-12-08,ncaaw,,,15,2628,TCU Horned Frogs,TCU,,2093.3,,,2026-12-06T22:00:00.000Z
 2026-12-08,ncaaw,,,16,238,Vanderbilt Commodores,VAN,,2080.1,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,17,264,Washington Huskies,WASH,,2073.1,,,2026-12-05T23:00:00.000Z
-2026-12-08,ncaaw,,,18,120,Maryland Terrapins,MD,,2065.6,,,2026-12-05T21:30:00.000Z
+2026-12-08,ncaaw,,,18,120,Maryland Terrapins,MD,,2067.6,,,2026-12-08T00:00:00.000Z
 2026-12-08,ncaaw,,,19,145,Ole Miss Rebels,MISS,,2065.6,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,20,127,Michigan State Spartans,MSU,,2056.5,,,2026-12-06T21:00:00.000Z
 2026-12-08,ncaaw,,,21,158,Nebraska Cornhuskers,NEB,,2055.4,,,2026-12-05T23:00:00.000Z
@@ -30,9 +30,9 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,29,38,Colorado Buffaloes,COLO,,2014.6,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,30,344,Mississippi State Bulldogs,MSST,,2014.4,,,2026-12-06T23:00:00.000Z
 2026-12-08,ncaaw,,,31,2483,Oregon Ducks,ORE,,2005.4,,,2026-12-06T23:00:00.000Z
-2026-12-08,ncaaw,,,32,197,Oklahoma State Cowgirls,OKST,,2000.7,,,2026-12-06T21:00:00.000Z
-2026-12-08,ncaaw,,,33,259,Virginia Tech Hokies,VT,,1995.4,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,34,25,California Golden Bears,CAL,,1988.8,,,2026-12-04T02:00:00.000Z
+2026-12-08,ncaaw,,,32,25,California Golden Bears,CAL,,2001.4,,,2026-12-08T03:30:00.000Z
+2026-12-08,ncaaw,,,33,197,Oklahoma State Cowgirls,OKST,,2000.7,,,2026-12-06T21:00:00.000Z
+2026-12-08,ncaaw,,,34,259,Virginia Tech Hokies,VT,,1995.4,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,35,333,Alabama Crimson Tide,ALA,,1984.2,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,36,66,Iowa State Cyclones,ISU,,1982.7,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,37,183,Syracuse Orange,SYR,,1982.6,,,2026-12-06T19:00:00.000Z
@@ -40,8 +40,8 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,39,2641,Texas Tech Lady Raiders,TTU,,1964.7,,,2026-12-02T00:00:00.000Z
 2026-12-08,ncaaw,,,40,61,Georgia Lady Bulldogs,UGA,,1955,,,2026-12-03T02:15:00.000Z
 2026-12-08,ncaaw,,,41,252,BYU Cougars,BYU,,1953.8,,,2026-12-05T21:30:00.000Z
-2026-12-08,ncaaw,,,42,84,Indiana Hoosiers,IU,,1946.4,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,43,163,Princeton Tigers,PRIN,,1946.3,,,2026-12-05T21:00:00.000Z
+2026-12-08,ncaaw,,,42,163,Princeton Tigers,PRIN,,1947.9,,,2026-12-08T00:00:00.000Z
+2026-12-08,ncaaw,,,43,84,Indiana Hoosiers,IU,,1946.4,,,2026-12-05T19:00:00.000Z
 2026-12-08,ncaaw,,,44,2,Auburn Tigers,AUB,,1942.5,,,2026-12-07T00:45:00.000Z
 2026-12-08,ncaaw,,,45,2390,Miami Hurricanes,MIA,,1939.9,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,46,245,Texas A&M Aggies,TA&M,,1929.9,,,2026-12-06T17:00:00.000Z
@@ -63,47 +63,47 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,62,12,Arizona Wildcats,ARIZ,,1858.2,,,2026-12-06T03:30:00.000Z
 2026-12-08,ncaaw,,,63,275,Wisconsin Badgers,WIS,,1854.4,,,2026-12-05T20:00:00.000Z
 2026-12-08,ncaaw,,,64,2571,South Dakota State Jackrabbits,SDST,,1852.3,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,65,248,Houston Cougars,HOU,,1841.8,,,2026-12-03T17:00:00.000Z
-2026-12-08,ncaaw,,,66,164,Rutgers Scarlet Knights,RUTG,,1839.8,,,2026-12-05T17:00:00.000Z
-2026-12-08,ncaaw,,,67,218,Temple Owls,TEM,,1834.3,,,2026-12-06T21:50:00.000Z
-2026-12-08,ncaaw,,,68,2541,Santa Clara Broncos,SCU,,1833.6,,,2026-12-06T21:00:00.000Z
+2026-12-08,ncaaw,,,65,164,Rutgers Scarlet Knights,RUTG,,1839.8,,,2026-12-05T17:00:00.000Z
+2026-12-08,ncaaw,,,66,218,Temple Owls,TEM,,1834.3,,,2026-12-06T21:50:00.000Z
+2026-12-08,ncaaw,,,67,2541,Santa Clara Broncos,SCU,,1833.6,,,2026-12-06T21:00:00.000Z
+2026-12-08,ncaaw,,,68,227,Rhode Island Rams,URI,,1833.3,,,2026-12-07T23:00:00.000Z
 2026-12-08,ncaaw,,,69,2509,Purdue Boilermakers,PUR,,1832.8,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,70,227,Rhode Island Rams,URI,,1828,,,2026-12-04T00:00:00.000Z
-2026-12-08,ncaaw,,,71,142,Missouri Tigers,MIZ,,1826.3,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,72,59,Georgia Tech Yellow Jackets,GT,,1826.3,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,73,193,Miami (OH) RedHawks,M-OH,,1825,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,74,156,Creighton Bluejays,CREI,,1824.1,,,2026-12-05T21:30:00.000Z
+2026-12-08,ncaaw,,,70,142,Missouri Tigers,MIZ,,1826.3,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,71,59,Georgia Tech Yellow Jackets,GT,,1826.3,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,72,193,Miami (OH) RedHawks,M-OH,,1825,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,73,156,Creighton Bluejays,CREI,,1824.1,,,2026-12-05T21:30:00.000Z
+2026-12-08,ncaaw,,,74,248,Houston Cougars,HOU,,1823.4,,,2026-12-08T01:00:00.000Z
 2026-12-08,ncaaw,,,75,2217,Fairfield Stags,FAIR,,1819.2,,,2026-12-03T16:00:00.000Z
 2026-12-08,ncaaw,,,76,219,Pennsylvania Quakers,PENN,,1816.9,,,2026-12-06T21:50:00.000Z
-2026-12-08,ncaaw,,,77,256,James Madison Dukes,JMU,,1815.2,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,78,70,Idaho Vandals,IDHO,,1814.7,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,79,2550,Seton Hall Pirates,HALL,,1810,,,2026-12-05T00:00:00.000Z
-2026-12-08,ncaaw,,,80,2348,Louisiana Tech Lady Techsters,LT,,1808.9,,,2026-11-29T20:00:00.000Z
-2026-12-08,ncaaw,,,81,2244,George Mason Patriots,GMU,,1804.2,,,2026-12-05T21:00:00.000Z
+2026-12-08,ncaaw,,,77,2348,Louisiana Tech Lady Techsters,LT,,1815.9,,,2026-12-08T00:30:00.000Z
+2026-12-08,ncaaw,,,78,256,James Madison Dukes,JMU,,1815.2,,,2026-12-05T19:00:00.000Z
+2026-12-08,ncaaw,,,79,70,Idaho Vandals,IDHO,,1814.7,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,80,2550,Seton Hall Pirates,HALL,,1810,,,2026-12-05T00:00:00.000Z
+2026-12-08,ncaaw,,,81,2244,George Mason Patriots,GMU,,1809.2,,,2026-12-07T23:00:00.000Z
 2026-12-08,ncaaw,,,82,2000,Abilene Christian Wildcats,ACU,,1802.5,,,2026-12-01T17:00:00.000Z
 2026-12-08,ncaaw,,,83,24,Stanford Cardinal,STAN,,1798.1,,,2026-12-03T00:15:00.000Z
-2026-12-08,ncaaw,,,84,93,Murray State Racers,MUR,,1793.3,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,85,269,Marquette Golden Eagles,MARQ,,1791.4,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,86,2603,Saint Joseph's Hawks,JOES,,1790.9,,,2026-12-06T19:15:00.000Z
-2026-12-08,ncaaw,,,87,2655,Tulane Green Wave,TULN,,1789,,,2026-12-02T23:30:00.000Z
-2026-12-08,ncaaw,,,88,2287,Illinois State Redbirds,ILST,,1788.5,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,89,2351,Loyola Marymount Lions,LMU,,1785.8,,,2026-12-03T02:00:00.000Z
+2026-12-08,ncaaw,,,84,147,Montana State Bobcats,MTST,,1795,,,2026-12-08T01:00:00.000Z
+2026-12-08,ncaaw,,,85,93,Murray State Racers,MUR,,1793.3,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,86,269,Marquette Golden Eagles,MARQ,,1791.4,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,87,2603,Saint Joseph's Hawks,JOES,,1790.9,,,2026-12-06T19:15:00.000Z
+2026-12-08,ncaaw,,,88,2655,Tulane Green Wave,TULN,,1789,,,2026-12-02T23:30:00.000Z
+2026-12-08,ncaaw,,,89,2287,Illinois State Redbirds,ILST,,1788.5,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,90,58,South Florida Bulls,USF,,1781.9,,,2026-12-05T00:00:00.000Z
 2026-12-08,ncaaw,,,91,2539,San Francisco Dons,SF,,1781.4,,,2026-12-05T02:00:00.000Z
 2026-12-08,ncaaw,,,92,276,Marshall Thundering Herd,MRSH,,1780.6,,,2026-12-06T18:00:00.000Z
 2026-12-08,ncaaw,,,93,2739,Green Bay Phoenix,GB,,1779.3,,,2026-12-05T22:30:00.000Z
 2026-12-08,ncaaw,,,94,2623,Missouri State Lady Bears,MOST,,1775.6,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,95,278,Fresno State Bulldogs,FRES,,1768.3,,,2026-12-05T22:30:00.000Z
-2026-12-08,ncaaw,,,96,154,Wake Forest Demon Deacons,WAKE,,1762.8,,,2026-12-07T00:45:00.000Z
-2026-12-08,ncaaw,,,97,2439,UNLV Lady Rebels,UNLV,,1760.9,,,2026-12-05T18:00:00.000Z
-2026-12-08,ncaaw,,,98,36,Colorado State Rams,CSU,,1759.8,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,99,2250,Gonzaga Bulldogs,GONZ,,1755.9,,,2026-12-06T21:00:00.000Z
-2026-12-08,ncaaw,,,100,2116,UCF Knights,UCF,,1754.7,,,2026-12-02T23:30:00.000Z
-2026-12-08,ncaaw,,,101,249,North Texas Mean Green,UNT,,1754.7,,,2026-12-05T21:00:00.000Z
-2026-12-08,ncaaw,,,102,2567,SMU Mustangs,SMU,,1753,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,103,46,Georgetown Hoyas,GTWN,,1752.2,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,104,2501,Portland Pilots,PORT,,1749.8,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,105,147,Montana State Bobcats,MTST,,1748.8,,,2026-12-06T01:00:00.000Z
+2026-12-08,ncaaw,,,95,2351,Loyola Marymount Lions,LMU,,1773.2,,,2026-12-08T03:30:00.000Z
+2026-12-08,ncaaw,,,96,278,Fresno State Bulldogs,FRES,,1768.3,,,2026-12-05T22:30:00.000Z
+2026-12-08,ncaaw,,,97,154,Wake Forest Demon Deacons,WAKE,,1762.8,,,2026-12-07T00:45:00.000Z
+2026-12-08,ncaaw,,,98,2439,UNLV Lady Rebels,UNLV,,1760.9,,,2026-12-05T18:00:00.000Z
+2026-12-08,ncaaw,,,99,36,Colorado State Rams,CSU,,1759.8,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,100,2116,UCF Knights,UCF,,1756.7,,,2026-12-07T23:30:00.000Z
+2026-12-08,ncaaw,,,101,2250,Gonzaga Bulldogs,GONZ,,1755.9,,,2026-12-06T21:00:00.000Z
+2026-12-08,ncaaw,,,102,249,North Texas Mean Green,UNT,,1754.7,,,2026-12-05T21:00:00.000Z
+2026-12-08,ncaaw,,,103,2567,SMU Mustangs,SMU,,1753,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,104,46,Georgetown Hoyas,GTWN,,1752.2,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,105,2501,Portland Pilots,PORT,,1749.8,,,2026-12-05T22:00:00.000Z
 2026-12-08,ncaaw,,,106,2132,Cincinnati Bearcats,CIN,,1748.8,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,107,305,DePaul Blue Demons,DEP,,1748.8,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,108,77,Northwestern Wildcats,NU,,1746.6,,,2026-12-05T19:00:00.000Z
@@ -114,7 +114,7 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,113,2335,Liberty Flames,LIB,,1732.3,,,2026-12-05T21:00:00.000Z
 2026-12-08,ncaaw,,,114,326,Texas State Bobcats,TXST,,1731.4,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,115,300,UC Irvine Anteaters,UCI,,1731.3,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,116,2253,Grand Canyon Lopes,GCU,,1726.7,,,2026-12-04T00:00:00.000Z
+2026-12-08,ncaaw,,,116,2253,Grand Canyon Lopes,GCU,,1729.8,,,2026-12-08T01:00:00.000Z
 2026-12-08,ncaaw,,,117,232,Charleston Cougars,COFC,,1725.2,,,2026-12-02T16:00:00.000Z
 2026-12-08,ncaaw,,,118,2393,Middle Tennessee Blue Raiders,MTSU,,1724.5,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,119,2449,North Dakota State Bison,NDSU,,1722,,,2026-12-03T17:00:00.000Z
@@ -126,14 +126,14 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,125,28,UC San Diego Tritons,UCSD,,1711.8,,,2026-12-05T22:00:00.000Z
 2026-12-08,ncaaw,,,126,2649,Toledo Rockets,TOL,,1711.7,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,127,294,Jacksonville Dolphins,JAX,,1708.1,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,128,235,Memphis Tigers,MEM,,1707.8,,,2026-12-04T00:00:00.000Z
-2026-12-08,ncaaw,,,129,2900,St. Thomas Tommies,STMN,,1707.2,,,2026-12-03T01:00:00.000Z
-2026-12-08,ncaaw,,,130,233,South Dakota Coyotes,SDAK,,1704.3,,,2026-12-05T00:00:00.000Z
-2026-12-08,ncaaw,,,131,103,Boston College Eagles,BC,,1703.1,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,132,2198,Eastern Kentucky Colonels,EKU,,1702.9,,,2026-12-06T21:00:00.000Z
-2026-12-08,ncaaw,,,133,21,San Diego State Aztecs,SDSU,,1697.1,,,2026-12-04T03:00:00.000Z
-2026-12-08,ncaaw,,,134,2636,UTSA Roadrunners,UTSA,,1696,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,135,113,Massachusetts Minutewomen,MASS,,1694.6,,,2026-12-05T18:00:00.000Z
+2026-12-08,ncaaw,,,128,2900,St. Thomas Tommies,STMN,,1707.2,,,2026-12-03T01:00:00.000Z
+2026-12-08,ncaaw,,,129,233,South Dakota Coyotes,SDAK,,1704.3,,,2026-12-05T00:00:00.000Z
+2026-12-08,ncaaw,,,130,103,Boston College Eagles,BC,,1703.1,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,131,2198,Eastern Kentucky Colonels,EKU,,1702.9,,,2026-12-06T21:00:00.000Z
+2026-12-08,ncaaw,,,132,235,Memphis Tigers,MEM,,1700.8,,,2026-12-08T00:30:00.000Z
+2026-12-08,ncaaw,,,133,113,Massachusetts Minutewomen,MASS,,1700.4,,,2026-12-07T23:00:00.000Z
+2026-12-08,ncaaw,,,134,21,San Diego State Aztecs,SDSU,,1697.1,,,2026-12-04T03:00:00.000Z
+2026-12-08,ncaaw,,,135,2636,UTSA Roadrunners,UTSA,,1696,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,136,2856,California Baptist Lancers,CBU,,1687.6,,,2026-12-05T22:00:00.000Z
 2026-12-08,ncaaw,,,137,324,Coastal Carolina Chanticleers,CCU,,1686.5,,,2026-12-06T18:00:00.000Z
 2026-12-08,ncaaw,,,138,526,Florida Gulf Coast Eagles,FGCU,,1686.5,,,2026-12-06T19:00:00.000Z
@@ -157,13 +157,13 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,156,2515,Radford Highlanders,RAD,,1662.7,,,2026-12-05T18:00:00.000Z
 2026-12-08,ncaaw,,,157,45,George Washington Revolutionaries,GW,,1660.3,,,2026-12-05T18:00:00.000Z
 2026-12-08,ncaaw,,,158,2534,Sam Houston Bearkats,SHSU,,1658.3,,,2026-12-06T23:00:00.000Z
-2026-12-08,ncaaw,,,159,2507,Providence Friars,PROV,,1656.3,,,2026-12-04T19:00:00.000Z
-2026-12-08,ncaaw,,,160,2272,High Point Panthers,HPU,,1655.7,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,161,2729,William & Mary Tribe,W&M,,1654.9,,,2026-12-04T00:00:00.000Z
-2026-12-08,ncaaw,,,162,2050,Ball State Cardinals,BALL,,1654.5,,,2026-12-04T23:30:00.000Z
-2026-12-08,ncaaw,,,163,2754,Youngstown State Penguins,YSU,,1653.4,,,2026-12-05T22:30:00.000Z
-2026-12-08,ncaaw,,,164,2026,App State Mountaineers,APP,,1651.3,,,2026-12-03T00:00:00.000Z
-2026-12-08,ncaaw,,,165,2210,Elon Phoenix,ELON,,1651,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,159,2272,High Point Panthers,HPU,,1655.7,,,2026-12-05T19:00:00.000Z
+2026-12-08,ncaaw,,,160,2729,William & Mary Tribe,W&M,,1654.9,,,2026-12-04T00:00:00.000Z
+2026-12-08,ncaaw,,,161,2050,Ball State Cardinals,BALL,,1654.5,,,2026-12-04T23:30:00.000Z
+2026-12-08,ncaaw,,,162,2754,Youngstown State Penguins,YSU,,1653.4,,,2026-12-05T22:30:00.000Z
+2026-12-08,ncaaw,,,163,2026,App State Mountaineers,APP,,1651.3,,,2026-12-03T00:00:00.000Z
+2026-12-08,ncaaw,,,164,2210,Elon Phoenix,ELON,,1651,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,165,2507,Providence Friars,PROV,,1651,,,2026-12-07T23:00:00.000Z
 2026-12-08,ncaaw,,,166,325,Cleveland State Vikings,CLE,,1648.3,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,167,2653,Troy Trojans,TROY,,1645,,,2026-12-05T20:00:00.000Z
 2026-12-08,ncaaw,,,168,167,New Mexico Lobos,UNM,,1641.5,,,2026-12-06T03:30:00.000Z
@@ -173,23 +173,23 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,172,2803,Bryant Bulldogs,BRY,,1636.9,,,2026-11-30T23:00:00.000Z
 2026-12-08,ncaaw,,,173,88,Southern Indiana Screaming Eagles,USI,,1635.9,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,174,399,UAlbany Great Danes,UALB,,1633.4,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,175,2329,Lehigh Mountain Hawks,LEH,,1632.4,,,2026-12-03T16:00:00.000Z
-2026-12-08,ncaaw,,,176,331,Eastern Washington Eagles,EWU,,1631.2,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,175,331,Eastern Washington Eagles,EWU,,1631.2,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,176,2329,Lehigh Mountain Hawks,LEH,,1630.5,,,2026-12-08T00:00:00.000Z
 2026-12-08,ncaaw,,,177,2617,Stephen F. Austin Ladyjacks,SFA,,1625.4,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,178,253,Southern Utah Thunderbirds,SUU,,1623.5,,,2026-12-05T21:00:00.000Z
 2026-12-08,ncaaw,,,179,2032,Arkansas State Red Wolves,ARST,,1622.5,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,180,2325,La Salle Explorers,LAS,,1619.2,,,2026-12-06T17:00:00.000Z
-2026-12-08,ncaaw,,,181,16,Sacramento State Hornets,SAC,,1618.2,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,182,265,Washington State Cougars,WSU,,1616,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,183,2453,North Alabama Lions,UNA,,1615.7,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,184,2378,UMBC Retrievers,UMBC,,1615.2,,,2026-12-03T23:00:00.000Z
+2026-12-08,ncaaw,,,181,2378,UMBC Retrievers,UMBC,,1619.1,,,2026-12-07T23:00:00.000Z
+2026-12-08,ncaaw,,,182,16,Sacramento State Hornets,SAC,,1618.2,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,183,265,Washington State Cougars,WSU,,1616,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,184,2453,North Alabama Lions,UNA,,1615.7,,,2026-12-05T19:00:00.000Z
 2026-12-08,ncaaw,,,185,166,New Mexico State Aggies,NMSU,,1614.9,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,186,2426,Navy Midshipmen,NAVY,,1614.9,,,2026-12-03T23:00:00.000Z
-2026-12-08,ncaaw,,,187,71,Bradley Braves,BRAD,,1613.8,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,188,79,Southern Illinois Salukis,SIU,,1611.6,,,2026-12-02T00:30:00.000Z
-2026-12-08,ncaaw,,,189,295,Old Dominion Monarchs,ODU,,1605.8,,,2026-12-04T00:00:00.000Z
-2026-12-08,ncaaw,,,190,250,UT Arlington Mavericks,UTA,,1603,,,2026-11-28T20:30:00.000Z
-2026-12-08,ncaaw,,,191,290,Georgia Southern Eagles,GASO,,1600.4,,,2026-11-29T18:00:00.000Z
+2026-12-08,ncaaw,,,186,71,Bradley Braves,BRAD,,1613.8,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,187,2426,Navy Midshipmen,NAVY,,1610,,,2026-12-07T23:00:00.000Z
+2026-12-08,ncaaw,,,188,295,Old Dominion Monarchs,ODU,,1605.8,,,2026-12-04T00:00:00.000Z
+2026-12-08,ncaaw,,,189,290,Georgia Southern Eagles,GASO,,1603.9,,,2026-12-07T16:00:00.000Z
+2026-12-08,ncaaw,,,190,79,Southern Illinois Salukis,SIU,,1603.1,,,2026-12-08T00:00:00.000Z
+2026-12-08,ncaaw,,,191,250,UT Arlington Mavericks,UTA,,1603,,,2026-11-28T20:30:00.000Z
 2026-12-08,ncaaw,,,192,2870,Purdue Fort Wayne Mastodons,PFW,,1598.2,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,193,189,Bowling Green Falcons,BGSU,,1597.7,,,2026-12-03T16:00:00.000Z
 2026-12-08,ncaaw,,,194,98,Western Kentucky Lady Toppers,WKU,,1597.2,,,2026-12-06T20:00:00.000Z
@@ -198,17 +198,17 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,197,2670,VCU Rams,VCU,,1595.9,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,198,2885,NJIT Highlanders,NJIT,,1590.4,,,2026-12-05T19:00:00.000Z
 2026-12-08,ncaaw,,,199,311,Maine Black Bears,ME,,1590.2,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,200,107,Holy Cross Crusaders,HC,,1587.7,,,2026-12-01T00:00:00.000Z
-2026-12-08,ncaaw,,,201,225,Brown Bears,BRWN,,1586.4,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,202,2523,Robert Morris Colonials,RMU,,1585.1,,,2026-12-05T21:00:00.000Z
-2026-12-08,ncaaw,,,203,2226,Florida Atlantic Owls,FAU,,1584.4,,,2026-12-05T18:00:00.000Z
-2026-12-08,ncaaw,,,204,2711,Western Michigan Broncos,WMU,,1583.8,,,2026-12-03T00:30:00.000Z
-2026-12-08,ncaaw,,,205,2382,Mercer Bears,MER,,1583.2,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,206,62,Hawai'i Rainbow Wahine,HAW,,1583,,,2026-11-29T21:00:00.000Z
-2026-12-08,ncaaw,,,207,2309,Kent State Golden Flashes,KENT,,1581.8,,,2026-12-02T17:00:00.000Z
-2026-12-08,ncaaw,,,208,301,San Diego Toreros,USD,,1581.6,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,209,139,Saint Louis Billikens,SLU,,1580.8,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,210,3084,Utah Valley Wolverines,UVU,,1580.6,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,200,225,Brown Bears,BRWN,,1586.4,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,201,2523,Robert Morris Colonials,RMU,,1585.1,,,2026-12-05T21:00:00.000Z
+2026-12-08,ncaaw,,,202,2226,Florida Atlantic Owls,FAU,,1584.4,,,2026-12-05T18:00:00.000Z
+2026-12-08,ncaaw,,,203,2711,Western Michigan Broncos,WMU,,1583.8,,,2026-12-03T00:30:00.000Z
+2026-12-08,ncaaw,,,204,2382,Mercer Bears,MER,,1583.2,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,205,62,Hawai'i Rainbow Wahine,HAW,,1583,,,2026-11-29T21:00:00.000Z
+2026-12-08,ncaaw,,,206,107,Holy Cross Crusaders,HC,,1581.8,,,2026-12-07T23:00:00.000Z
+2026-12-08,ncaaw,,,207,301,San Diego Toreros,USD,,1581.6,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,208,139,Saint Louis Billikens,SLU,,1580.8,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,209,3084,Utah Valley Wolverines,UVU,,1580.6,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,210,2309,Kent State Golden Flashes,KENT,,1579.6,,,2026-12-08T00:00:00.000Z
 2026-12-08,ncaaw,,,211,2698,West Georgia Wolves,WGA,,1576.8,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,212,161,Fairleigh Dickinson Knights,FDU,,1576.1,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,213,198,Oral Roberts Golden Eagles,ORU,,1575.2,,,2026-12-05T20:00:00.000Z
@@ -219,17 +219,17 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,218,2229,Florida International Panthers,FIU,,1570.2,,,2026-12-05T18:00:00.000Z
 2026-12-08,ncaaw,,,219,2454,North Florida Ospreys,UNF,,1569.8,,,2026-12-06T19:45:00.000Z
 2026-12-08,ncaaw,,,220,2239,Cal State Fullerton Titans,CSUF,,1568.3,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,221,2635,Tennessee Tech Golden Eagles,TNTC,,1567,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,222,179,St. Bonaventure Bonnies,SBU,,1566.1,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,223,282,Indiana State Sycamores,INST,,1562.4,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,224,119,Towson Tigers,TOW,,1562.3,,,2026-12-03T23:00:00.000Z
-2026-12-08,ncaaw,,,225,2837,East Texas A&M Lions,ETAM,,1562,,,2026-12-04T00:30:00.000Z
-2026-12-08,ncaaw,,,226,2466,Northwestern State Lady Demons,NWST,,1561.9,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,227,2638,UTEP Miners,UTEP,,1561.9,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,228,151,East Carolina Pirates,ECU,,1561.5,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,229,231,Furman Paladins,FUR,,1561.1,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,230,350,UNC Wilmington Seahawks,UNCW,,1561.1,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,231,56,Stetson Hatters,STET,,1558,,,2026-12-02T00:00:00.000Z
+2026-12-08,ncaaw,,,221,56,Stetson Hatters,STET,,1567.2,,,2026-12-08T00:00:00.000Z
+2026-12-08,ncaaw,,,222,2635,Tennessee Tech Golden Eagles,TNTC,,1567,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,223,179,St. Bonaventure Bonnies,SBU,,1566.1,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,224,282,Indiana State Sycamores,INST,,1562.4,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,225,119,Towson Tigers,TOW,,1562.3,,,2026-12-03T23:00:00.000Z
+2026-12-08,ncaaw,,,226,2837,East Texas A&M Lions,ETAM,,1562,,,2026-12-04T00:30:00.000Z
+2026-12-08,ncaaw,,,227,2466,Northwestern State Lady Demons,NWST,,1561.9,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,228,2638,UTEP Miners,UTEP,,1561.9,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,229,151,East Carolina Pirates,ECU,,1561.5,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,230,231,Furman Paladins,FUR,,1561.1,,,2026-12-05T19:00:00.000Z
+2026-12-08,ncaaw,,,231,350,UNC Wilmington Seahawks,UNCW,,1561.1,,,2026-12-06T18:00:00.000Z
 2026-12-08,ncaaw,,,232,2460,Northern Iowa Panthers,UNI,,1556.9,,,2026-12-04T00:30:00.000Z
 2026-12-08,ncaaw,,,233,2815,Lindenwood Lions,LIN,,1551.2,,,2026-12-05T00:00:00.000Z
 2026-12-08,ncaaw,,,234,2005,Air Force Falcons,AF,,1550.1,,,2026-12-05T20:00:00.000Z
@@ -242,16 +242,16 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,241,2275,Hofstra Pride,HOF,,1544.5,,,2026-12-06T17:00:00.000Z
 2026-12-08,ncaaw,,,242,2747,Wofford Terriers,WOF,,1543.7,,,2026-12-05T19:00:00.000Z
 2026-12-08,ncaaw,,,243,2717,Western Carolina Catamounts,WCU,,1543.5,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,244,5,UAB Blazers,UAB,,1537.1,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,245,2320,Lamar Cardinals,LAM,,1535,,,2026-12-04T00:30:00.000Z
-2026-12-08,ncaaw,,,246,85,IU Indianapolis Jaguars,IUIN,,1534.1,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,247,2724,Wichita State Shockers,WICH,,1534,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,248,2692,Weber State Wildcats,WEB,,1533.3,,,2026-12-05T21:00:00.000Z
-2026-12-08,ncaaw,,,249,2350,Loyola Chicago Ramblers,LUC,,1530.8,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,250,2627,Tarleton State Texans,TAR,,1529.9,,,2026-12-05T01:00:00.000Z
-2026-12-08,ncaaw,,,251,2547,Seattle U Redhawks,SEA,,1528.6,,,2026-12-05T21:00:00.000Z
-2026-12-08,ncaaw,,,252,2751,Wyoming Cowgirls,WYO,,1528.5,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,253,2565,SIU Edwardsville Cougars,SIUE,,1528.3,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,244,2320,Lamar Cardinals,LAM,,1539,,,2026-12-07T17:00:00.000Z
+2026-12-08,ncaaw,,,245,5,UAB Blazers,UAB,,1537.1,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,246,2565,SIU Edwardsville Cougars,SIUE,,1536.8,,,2026-12-08T00:00:00.000Z
+2026-12-08,ncaaw,,,247,85,IU Indianapolis Jaguars,IUIN,,1534.1,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,248,2724,Wichita State Shockers,WICH,,1534,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,249,2692,Weber State Wildcats,WEB,,1533.3,,,2026-12-05T21:00:00.000Z
+2026-12-08,ncaaw,,,250,2350,Loyola Chicago Ramblers,LUC,,1530.8,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,251,2627,Tarleton State Texans,TAR,,1529.9,,,2026-12-05T01:00:00.000Z
+2026-12-08,ncaaw,,,252,2547,Seattle U Redhawks,SEA,,1528.6,,,2026-12-05T21:00:00.000Z
+2026-12-08,ncaaw,,,253,2751,Wyoming Cowgirls,WYO,,1528.5,,,2026-12-06T20:00:00.000Z
 2026-12-08,ncaaw,,,254,159,Dartmouth Big Green,DART,,1526.5,,,2026-12-05T16:00:00.000Z
 2026-12-08,ncaaw,,,255,2561,Siena Saints,SIE,,1526,,,2026-12-05T19:00:00.000Z
 2026-12-08,ncaaw,,,256,172,Cornell Big Red,COR,,1524.2,,,2026-12-06T19:00:00.000Z
@@ -265,12 +265,12 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,264,270,Milwaukee Panthers,MILW,,1511.8,,,2026-12-05T21:00:00.000Z
 2026-12-08,ncaaw,,,265,2230,Fordham Rams,FOR,,1511.5,,,2026-12-05T20:00:00.000Z
 2026-12-08,ncaaw,,,266,314,Iona Gaels,IONA,,1510.9,,,2026-12-05T16:00:00.000Z
-2026-12-08,ncaaw,,,267,2546,Southeast Missouri State Redhawks,SEMO,,1508.3,,,2026-12-02T00:30:00.000Z
-2026-12-08,ncaaw,,,268,2199,Eastern Michigan Eagles,EMU,,1507.8,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,269,140,Kansas City Roos,KC,,1506.2,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,270,2181,Drake Bulldogs,DRKE,,1506.2,,,2026-12-05T21:30:00.000Z
-2026-12-08,ncaaw,,,271,2084,Buffalo Bulls,BUF,,1506,,,2026-12-06T17:00:00.000Z
-2026-12-08,ncaaw,,,272,2463,Cal State Northridge Matadors,CSUN,,1505.8,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,267,2199,Eastern Michigan Eagles,EMU,,1507.8,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,268,140,Kansas City Roos,KC,,1506.2,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,269,2181,Drake Bulldogs,DRKE,,1506.2,,,2026-12-05T21:30:00.000Z
+2026-12-08,ncaaw,,,270,2084,Buffalo Bulls,BUF,,1506,,,2026-12-06T17:00:00.000Z
+2026-12-08,ncaaw,,,271,2463,Cal State Northridge Matadors,CSUN,,1505.8,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,272,2546,Southeast Missouri State Redhawks,SEMO,,1505.2,,,2026-12-08T01:00:00.000Z
 2026-12-08,ncaaw,,,273,2582,Southern Jaguars,SOU,,1504.6,,,2026-12-05T20:00:00.000Z
 2026-12-08,ncaaw,,,274,2448,North Carolina A&T Aggies,NCAT,,1502,,,2026-12-02T00:00:00.000Z
 2026-12-08,ncaaw,,,275,2433,UL Monroe Warhawks,ULM,,1499.2,,,2026-12-06T20:00:00.000Z
@@ -345,8 +345,8 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,344,217,Swarthmore Garnet,SWTH,,1381.8,,,2026-11-03T23:00:00.000Z
 2026-12-08,ncaaw,,,345,2827,Rowan Profs,ROW,,1381.6,,,2026-11-18T21:30:00.000Z
 2026-12-08,ncaaw,,,346,134739,St. Catherine Wildcats,STCU,,1380.3,,,2026-11-11T01:00:00.000Z
-2026-12-08,ncaaw,,,347,2277,Houston Christian Huskies,HCU,,1380.1,,,2026-12-05T19:00:00.000Z
-2026-12-08,ncaaw,,,348,2197,Eastern Illinois Panthers,EIU,,1379.7,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,347,2197,Eastern Illinois Panthers,EIU,,1379.7,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,348,2277,Houston Christian Huskies,HCU,,1378.5,,,2026-12-08T00:00:00.000Z
 2026-12-08,ncaaw,,,349,109,MIT Engineers,MIT,,1378.3,,,2026-11-02T22:00:00.000Z
 2026-12-08,ncaaw,,,350,91,Bellarmine Knights,BELL,,1377.1,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,351,29,Redlands Bulldogs,REDL,,1377,,,2026-11-03T00:00:00.000Z
@@ -361,13 +361,13 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,360,104,Boston University Terriers,BU,,1373.3,,,2026-12-05T18:00:00.000Z
 2026-12-08,ncaaw,,,361,134895,Georgia Southern-East Georgia Golden Eagles,GEO,,1372.5,,,2026-11-28T21:00:00.000Z
 2026-12-08,ncaaw,,,362,2096,Cameron Aggies,CAMR,,1372.3,,,2026-11-07T01:00:00.000Z
-2026-12-08,ncaaw,,,363,2154,Coppin State Eagles,COPP,,1371.9,,,2026-12-03T23:00:00.000Z
-2026-12-08,ncaaw,,,364,131669,Bryant & Stratton-Albany Bobcats,B&SA,,1371.1,,,2026-11-13T23:00:00.000Z
-2026-12-08,ncaaw,,,365,536,Hastings Broncos,HAST,,1370.5,,,2026-11-03T00:00:00.000Z
-2026-12-08,ncaaw,,,366,2155,Cornell (IA) Rams,CNIA,,1370.4,,,2026-11-12T00:00:00.000Z
-2026-12-08,ncaaw,,,367,2634,Tennessee State Lady Tigers,TNST,,1369.6,,,2026-12-06T20:00:00.000Z
-2026-12-08,ncaaw,,,368,131726,Park (MO) Pirates,PARK,,1369.3,,,2026-11-29T19:00:00.000Z
-2026-12-08,ncaaw,,,369,131780,SUNY Morrisville Mustangs,NYMS,,1368.6,,,2026-11-03T23:00:00.000Z
+2026-12-08,ncaaw,,,363,131669,Bryant & Stratton-Albany Bobcats,B&SA,,1371.1,,,2026-11-13T23:00:00.000Z
+2026-12-08,ncaaw,,,364,536,Hastings Broncos,HAST,,1370.5,,,2026-11-03T00:00:00.000Z
+2026-12-08,ncaaw,,,365,2155,Cornell (IA) Rams,CNIA,,1370.4,,,2026-11-12T00:00:00.000Z
+2026-12-08,ncaaw,,,366,2634,Tennessee State Lady Tigers,TNST,,1369.6,,,2026-12-06T20:00:00.000Z
+2026-12-08,ncaaw,,,367,131726,Park (MO) Pirates,PARK,,1369.3,,,2026-11-29T19:00:00.000Z
+2026-12-08,ncaaw,,,368,131780,SUNY Morrisville Mustangs,NYMS,,1368.6,,,2026-11-03T23:00:00.000Z
+2026-12-08,ncaaw,,,369,2154,Coppin State Eagles,COPP,,1368,,,2026-12-07T23:00:00.000Z
 2026-12-08,ncaaw,,,370,3163,Roosevelt Lakers,RSVT,,1367.9,,,2026-11-25T00:00:00.000Z
 2026-12-08,ncaaw,,,371,108847,St. Thomas Aquinas Spartans,STAC,,1367.7,,,2026-11-05T22:00:00.000Z
 2026-12-08,ncaaw,,,372,2022,American International Yellow Jackets,AIC,,1367,,,2026-11-30T23:00:00.000Z
@@ -388,27 +388,27 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,387,2487,Pace Setters,PACE,,1356.7,,,2026-11-03T00:00:00.000Z
 2026-12-08,ncaaw,,,388,2368,Marist Red Foxes,MRST,,1356.3,,,2026-12-05T22:00:00.000Z
 2026-12-08,ncaaw,,,389,2385,Mercyhurst Lakers,MERC,,1354.5,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,390,2092,Cal State Dominguez Hills Toros,CSDH,,1353.5,,,2026-11-11T02:00:00.000Z
-2026-12-08,ncaaw,,,391,131686,Elms Blazers,ELMS,,1352.1,,,2026-11-02T21:30:00.000Z
-2026-12-08,ncaaw,,,392,299,Long Beach State Beach,LBSU,,1350.4,,,2026-12-05T22:00:00.000Z
-2026-12-08,ncaaw,,,393,2081,Bryan Lions,BRYN,,1350.3,,,2026-11-20T00:00:00.000Z
-2026-12-08,ncaaw,,,394,2699,West Liberty Hilltoppers,WLU,,1350.3,,,2026-11-29T19:00:00.000Z
-2026-12-08,ncaaw,,,395,589,Oklahoma Christian Eagles,OKCU,,1349.8,,,2026-11-02T16:30:00.000Z
-2026-12-08,ncaaw,,,396,2179,Dominican (NY) Chargers,DMNY,,1348.4,,,2026-11-02T16:00:00.000Z
-2026-12-08,ncaaw,,,397,2529,Sacred Heart Pioneers,SHU,,1348.2,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,398,2830,Saint Anselm Hawks,SANS,,1347.8,,,2026-11-02T21:00:00.000Z
-2026-12-08,ncaaw,,,399,2839,Tusculum Pioneers,TUSC,,1347.5,,,2026-11-19T23:00:00.000Z
-2026-12-08,ncaaw,,,400,2028,Arkansas Monticello Boll Weevils,UAM,,1347.2,,,2026-11-05T17:00:00.000Z
-2026-12-08,ncaaw,,,401,2965,Clarke Pride,CKE,,1347.1,,,2026-11-04T00:00:00.000Z
-2026-12-08,ncaaw,,,402,5793,Defiance Yellow Jackets,DFC,,1346.4,,,2026-11-02T23:00:00.000Z
-2026-12-08,ncaaw,,,403,2163,Dallas Crusaders,DALL,,1346,,,2026-11-25T00:30:00.000Z
-2026-12-08,ncaaw,,,404,2542,Savannah State Tigers,SAV,,1345.5,,,2026-11-09T23:00:00.000Z
-2026-12-08,ncaaw,,,405,2415,Morgan State Lady Bears,MORG,,1344.5,,,2026-12-05T00:00:00.000Z
+2026-12-08,ncaaw,,,390,2029,Arkansas-Pine Bluff Golden Lions,UAPB,,1353.9,,,2026-12-07T23:30:00.000Z
+2026-12-08,ncaaw,,,391,2092,Cal State Dominguez Hills Toros,CSDH,,1353.5,,,2026-11-11T02:00:00.000Z
+2026-12-08,ncaaw,,,392,131686,Elms Blazers,ELMS,,1352.1,,,2026-11-02T21:30:00.000Z
+2026-12-08,ncaaw,,,393,299,Long Beach State Beach,LBSU,,1350.4,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,394,2081,Bryan Lions,BRYN,,1350.3,,,2026-11-20T00:00:00.000Z
+2026-12-08,ncaaw,,,395,2699,West Liberty Hilltoppers,WLU,,1350.3,,,2026-11-29T19:00:00.000Z
+2026-12-08,ncaaw,,,396,589,Oklahoma Christian Eagles,OKCU,,1349.8,,,2026-11-02T16:30:00.000Z
+2026-12-08,ncaaw,,,397,2179,Dominican (NY) Chargers,DMNY,,1348.4,,,2026-11-02T16:00:00.000Z
+2026-12-08,ncaaw,,,398,2529,Sacred Heart Pioneers,SHU,,1348.2,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,399,2830,Saint Anselm Hawks,SANS,,1347.8,,,2026-11-02T21:00:00.000Z
+2026-12-08,ncaaw,,,400,2839,Tusculum Pioneers,TUSC,,1347.5,,,2026-11-19T23:00:00.000Z
+2026-12-08,ncaaw,,,401,2028,Arkansas Monticello Boll Weevils,UAM,,1347.2,,,2026-11-05T17:00:00.000Z
+2026-12-08,ncaaw,,,402,2965,Clarke Pride,CKE,,1347.1,,,2026-11-04T00:00:00.000Z
+2026-12-08,ncaaw,,,403,5793,Defiance Yellow Jackets,DFC,,1346.4,,,2026-11-02T23:00:00.000Z
+2026-12-08,ncaaw,,,404,2163,Dallas Crusaders,DALL,,1346,,,2026-11-25T00:30:00.000Z
+2026-12-08,ncaaw,,,405,2542,Savannah State Tigers,SAV,,1345.5,,,2026-11-09T23:00:00.000Z
 2026-12-08,ncaaw,,,406,2502,Portland State Vikings,PRST,,1344.3,,,2026-12-05T22:00:00.000Z
 2026-12-08,ncaaw,,,407,2476,Oglethorpe Stormy Petrels,OGLE,,1343.9,,,2026-11-02T23:00:00.000Z
-2026-12-08,ncaaw,,,408,2029,Arkansas-Pine Bluff Golden Lions,UAPB,,1343.7,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,409,322,Lafayette Leopards,LAF,,1343.6,,,2026-12-06T18:00:00.000Z
-2026-12-08,ncaaw,,,410,13,Cal Poly Mustangs,CP,,1343.2,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,408,322,Lafayette Leopards,LAF,,1343.6,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,409,13,Cal Poly Mustangs,CP,,1343.2,,,2026-12-05T22:00:00.000Z
+2026-12-08,ncaaw,,,410,2415,Morgan State Lady Bears,MORG,,1342.5,,,2026-12-07T23:30:00.000Z
 2026-12-08,ncaaw,,,411,2013,Albany State Golden Rams,ABSU,,1341.8,,,2026-11-12T16:00:00.000Z
 2026-12-08,ncaaw,,,412,2486,Pacific Lutheran Lutes,PCLT,,1339.8,,,2026-11-18T19:00:00.000Z
 2026-12-08,ncaaw,,,413,109206,Baker Wildcats,BAK,,1339,,,2026-11-02T17:00:00.000Z
@@ -436,18 +436,18 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,435,44,American University Eagles,AMER,,1323.9,,,2026-12-06T18:00:00.000Z
 2026-12-08,ncaaw,,,436,229,Coker Cobras,COKR,,1320.2,,,2026-11-21T19:00:00.000Z
 2026-12-08,ncaaw,,,437,2427,UNC Asheville Bulldogs,UNCA,,1319.9,,,2026-12-05T21:00:00.000Z
-2026-12-08,ncaaw,,,438,2504,Prairie View A&M Lady Panthers,PV,,1318.9,,,2026-12-05T00:00:00.000Z
-2026-12-08,ncaaw,,,439,2612,Saint Peter's Peacocks,SPU,,1316.1,,,2026-12-03T00:00:00.000Z
-2026-12-08,ncaaw,,,440,2905,UT Dallas Comets,UTD,,1316,,,2026-11-27T21:00:00.000Z
-2026-12-08,ncaaw,,,441,2943,New England College Pilgrims,NEC,,1315.7,,,2026-11-02T23:00:00.000Z
-2026-12-08,ncaaw,,,442,2660,UMass Boston UMASS BOSTON,MBOS,,1315.2,,,2026-11-10T23:00:00.000Z
-2026-12-08,ncaaw,,,443,112704,Stevenson Mustangs,STVS,,1313.4,,,2026-11-02T23:00:00.000Z
-2026-12-08,ncaaw,,,444,2892,Rust Bearcats,RUST,,1312.6,,,2026-12-02T00:00:00.000Z
-2026-12-08,ncaaw,,,445,510,Culver Stockton Wildcats,CUST,,1312.5,,,2026-11-10T17:00:00.000Z
-2026-12-08,ncaaw,,,446,2882,UNC Pembroke Braves,UNCP,,1312.4,,,2026-11-03T00:00:00.000Z
-2026-12-08,ncaaw,,,447,2330,Le Moyne Dolphins,LEM,,1311,,,2026-12-06T19:00:00.000Z
-2026-12-08,ncaaw,,,448,2241,Gardner-Webb Runnin' Bulldogs,GWEB,,1310.2,,,2026-12-06T23:00:00.000Z
-2026-12-08,ncaaw,,,449,2441,New Haven Chargers,NHVN,,1309.2,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,438,2612,Saint Peter's Peacocks,SPU,,1316.1,,,2026-12-03T00:00:00.000Z
+2026-12-08,ncaaw,,,439,2905,UT Dallas Comets,UTD,,1316,,,2026-11-27T21:00:00.000Z
+2026-12-08,ncaaw,,,440,2943,New England College Pilgrims,NEC,,1315.7,,,2026-11-02T23:00:00.000Z
+2026-12-08,ncaaw,,,441,2660,UMass Boston UMASS BOSTON,MBOS,,1315.2,,,2026-11-10T23:00:00.000Z
+2026-12-08,ncaaw,,,442,112704,Stevenson Mustangs,STVS,,1313.4,,,2026-11-02T23:00:00.000Z
+2026-12-08,ncaaw,,,443,2892,Rust Bearcats,RUST,,1312.6,,,2026-12-02T00:00:00.000Z
+2026-12-08,ncaaw,,,444,510,Culver Stockton Wildcats,CUST,,1312.5,,,2026-11-10T17:00:00.000Z
+2026-12-08,ncaaw,,,445,2882,UNC Pembroke Braves,UNCP,,1312.4,,,2026-11-03T00:00:00.000Z
+2026-12-08,ncaaw,,,446,2330,Le Moyne Dolphins,LEM,,1311,,,2026-12-06T19:00:00.000Z
+2026-12-08,ncaaw,,,447,2241,Gardner-Webb Runnin' Bulldogs,GWEB,,1310.2,,,2026-12-06T23:00:00.000Z
+2026-12-08,ncaaw,,,448,2441,New Haven Chargers,NHVN,,1309.2,,,2026-12-06T18:00:00.000Z
+2026-12-08,ncaaw,,,449,2504,Prairie View A&M Lady Panthers,PV,,1308.8,,,2026-12-07T17:00:00.000Z
 2026-12-08,ncaaw,,,450,50,Florida A&M Rattlers,FAMU,,1308.6,,,2026-12-06T19:00:00.000Z
 2026-12-08,ncaaw,,,451,109672,Bushnell Beacons,BHL,,1307.3,,,2026-11-02T18:00:00.000Z
 2026-12-08,ncaaw,,,452,2610,St. Mary's (TX) Rattlers,SMTX,,1306.8,,,2026-11-25T01:00:00.000Z
@@ -485,12 +485,12 @@ date,league,variant,group,rank,id,name,abbrev,country,rating,games,last_played,a
 2026-12-08,ncaaw,,,484,109516,Misericordia Cougars,MISE,,1280.7,,,2026-11-29T19:00:00.000Z
 2026-12-08,ncaaw,,,485,100277,Pensacola Christian Eagles,PCC,,1277.3,,,2026-11-09T16:30:00.000Z
 2026-12-08,ncaaw,,,486,191,Heidelberg Student Princes,HDBG,,1276.8,,,2026-11-17T16:00:00.000Z
-2026-12-08,ncaaw,,,487,2127,Charleston Southern Buccaneers,CHSO,,1276.8,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,488,2560,Shorter Hawks,SHOU,,1275.7,,,2026-11-28T19:00:00.000Z
-2026-12-08,ncaaw,,,489,2054,Barton Bulldogs,BART,,1274.6,,,2026-11-03T23:00:00.000Z
-2026-12-08,ncaaw,,,490,2753,Xavier (LA) Gold Rush,XULA,,1274.3,,,2026-11-04T00:00:00.000Z
-2026-12-08,ncaaw,,,491,2443,LSU New Orleans Privateers,NOLA,,1274,,,2026-12-05T20:00:00.000Z
-2026-12-08,ncaaw,,,492,3091,Hope International Royals,HIU,,1274,,,2026-12-01T02:00:00.000Z
+2026-12-08,ncaaw,,,487,2560,Shorter Hawks,SHOU,,1275.7,,,2026-11-28T19:00:00.000Z
+2026-12-08,ncaaw,,,488,2054,Barton Bulldogs,BART,,1274.6,,,2026-11-03T23:00:00.000Z
+2026-12-08,ncaaw,,,489,2753,Xavier (LA) Gold Rush,XULA,,1274.3,,,2026-11-04T00:00:00.000Z
+2026-12-08,ncaaw,,,490,2443,LSU New Orleans Privateers,NOLA,,1274,,,2026-12-05T20:00:00.000Z
+2026-12-08,ncaaw,,,491,3091,Hope International Royals,HIU,,1274,,,2026-12-01T02:00:00.000Z
+2026-12-08,ncaaw,,,492,2127,Charleston Southern Buccaneers,CHSO,,1273.4,,,2026-12-07T16:00:00.000Z
 2026-12-08,ncaaw,,,493,2418,Mount Olive Trojans,UMO,,1272.6,,,2026-11-29T18:00:00.000Z
 2026-12-08,ncaaw,,,494,109616,Waldorf Warriors,WLDF,,1271.8,,,2026-12-02T01:00:00.000Z
 2026-12-08,ncaaw,,,495,3178,Ave Maria Gyrenes,AVEM,,1269.9,,,2026-11-12T00:00:00.000Z
