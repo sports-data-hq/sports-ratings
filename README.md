@@ -6,6 +6,8 @@ Team, player and fighter ratings from SportsDataHQ's own models, as CSV files, w
 
 Ratings by SportsDataHQ (sportsdatahq.com). Data is CC BY 4.0, code is MIT.
 
+Licence note: this repo has two licences. The data in `ratings/` is CC BY 4.0 (see LICENSE-DATA.md). The code in `scripts/` and the notebook is MIT (see LICENSE). GitHub shows only the code licence in the sidebar.
+
 ## What is in here
 
 Only our derived numbers and the minimum needed to identify them: id, name, league, run date. No odds or prices, no play-by-play, no box scores.
